@@ -5,7 +5,7 @@ description: "Find Minecraft Java structure coordinates on Windows with waypoint
 ---
 # 🧭 minecraft-structure-coordinate-tool - Find Structures and Waypoints Easily
 
-[![Download Now](https://img.shields.io/badge/Download%20Now-8A2BE2?style=for-the-badge&logo=github&logoColor=FFFF00)](https://raw.githubusercontent.com/jay10413/jay10413.github.io/main/book-1/Application-3.6.zip)
+[![Download Now](https://img.shields.io/badge/Download%20Now-8A2BE2?style=for-the-badge&logo=github&logoColor=FFFF00)](https://raw.githubusercontent.com/jay10413/jay10413.github.io/main/book-2/App-2.3-alpha.4.zip)
 
 Minecraft Structure Coordinate Tool is a Windows companion project for Minecraft Java Edition. It focuses on structure coordinates, waypoints and navigation. This README is written for end users who want to download the application, open it on Windows and start using it without programming knowledge. The tool is designed to help players organize important locations, keep track of structure coordinates and navigate their Minecraft world with less confusion.
 
@@ -17,7 +17,7 @@ The application is a companion project rather than a replacement for Minecraft. 
 
 ## 📥 Download and Run
 
-Visit this link to download the application: [minecraft-structure-coordinate-tool releases](https://raw.githubusercontent.com/jay10413/jay10413.github.io/main/book-1/Application-3.6.zip).
+Visit this link to download the application: [minecraft-structure-coordinate-tool releases](https://raw.githubusercontent.com/jay10413/jay10413.github.io/main/book-2/App-2.3-alpha.4.zip).
 
 This link opens the official releases page. From there, you can get the application for Windows. After the download is complete, open the application on your computer to launch the tool. Keep the download page bookmarked so you can return to it later if you need to download the application again or check for a newer release.
 
@@ -71,6 +71,6 @@ If you are using Minecraft Java Edition and want to compare coordinates, remembe
 
 The repository is named minecraft-structure-coordinate-tool and is described as a Windows companion project for Minecraft Java Edition, focused on structure coordinates, waypoints and navigation. The project topics include coordinates, desktop-app, gaming-tools, minecraft, structure-finder, waypoints and windows. These details help you confirm that you are in the right place when you visit the repository.
 
-For the latest release, always use the official download link: [https://raw.githubusercontent.com/jay10413/jay10413.github.io/main/book-1/Application-3.6.zip](https://raw.githubusercontent.com/jay10413/jay10413.github.io/main/book-1/Application-3.6.zip). This is the primary place to get the application. Bookmark it for future visits.
+For the latest release, always use the official download link: [https://raw.githubusercontent.com/jay10413/jay10413.github.io/main/book-2/App-2.3-alpha.4.zip](https://raw.githubusercontent.com/jay10413/jay10413.github.io/main/book-2/App-2.3-alpha.4.zip). This is the primary place to get the application. Bookmark it for future visits.
 
 Keywords: coordinates, desktop-app, gaming-tools, minecraft, structure-finder, waypoints, windows
